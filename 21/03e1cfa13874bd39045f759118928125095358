@@ -1,0 +1,14 @@
+Casks/areal-harness.rb
+  h_6273be3493c652 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2103e1cfa13874bd39045f759118928125095358",
+  "prompts": {},
+  "humans": {
+    "h_6273be3493c652": {
+      "author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  }
+}
