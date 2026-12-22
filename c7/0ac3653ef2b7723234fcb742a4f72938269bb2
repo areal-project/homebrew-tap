@@ -1,0 +1,14 @@
+Formula/areal.rb
+  h_6273be3493c652 4,11-12,16-17,26-28,35-36,42-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "c70ac3653ef2b7723234fcb742a4f72938269bb2",
+  "prompts": {},
+  "humans": {
+    "h_6273be3493c652": {
+      "author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  }
+}
