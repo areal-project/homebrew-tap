@@ -1,0 +1,19 @@
+Formula/areal.rb
+  s_abc6209f55ffeb::t_8b2a4a5ff26e03 4,11-12,16-17,42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3b236d865b6e688a5ccac1f0adaa06d32d7749d5",
+  "prompts": {},
+  "sessions": {
+    "s_abc6209f55ffeb": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "569611cd-d289-4ce3-8f41-a824c5565f9e",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  }
+}
