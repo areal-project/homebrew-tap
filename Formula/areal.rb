@@ -1,20 +1,20 @@
 class Areal < Formula
   desc "Agent harness with a terminal UI and local tool runtime"
   homepage "https://github.com/areal-project/AReaL-Harness"
-  version "0.1.39"
+  version "0.1.40"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sequoia
     depends_on xcode: :clt
-    url "https://github.com/areal-project/AReaL-Harness/releases/download/v0.1.39/areal-harness-v0.1.39-aarch64-apple-darwin.tar.gz"
-    sha256 "0e8759467423f6145acd48c05c39408325e59f5eb06bb4e529502ab2bc771333"
+    url "https://github.com/areal-project/AReaL-Harness/releases/download/v0.1.40/areal-harness-v0.1.40-aarch64-apple-darwin.tar.gz"
+    sha256 "1f92d898ee5ed4e4bdfc2af4cecc7b86d0f0ac7de1ad71e1b519adb3bd9c7b8f"
   end
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/areal-project/AReaL-Harness/releases/download/v0.1.39/areal-harness-v0.1.39-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "a2fd356f3524f3245a512c50995d38231d1ec65d4c52e8ea456bd73343d9fbbb"
+    url "https://github.com/areal-project/AReaL-Harness/releases/download/v0.1.40/areal-harness-v0.1.40-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "c2ac9143582268901d4bbf7f1839462da2d230435beb2459be7cb42de1870d9c"
   end
 
   def install
@@ -39,7 +39,7 @@ class Areal < Formula
   end
 
   test do
-    assert_equal "areal 0.1.39", shell_output("#{bin}/areal-harness --version").strip
+    assert_equal "areal 0.1.40", shell_output("#{bin}/areal-harness --version").strip
     assert_path_exists libexec/"LICENSE"
     assert_path_exists libexec/"libexec/areal/areal-runtime"
     assert_path_exists libexec/"libexec/areal/areal-runtime-fs"
