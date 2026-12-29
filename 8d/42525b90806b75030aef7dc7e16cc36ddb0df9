@@ -1,0 +1,19 @@
+Casks/areal-harness.rb
+  s_abc6209f55ffeb::t_b4b0a13d9dfc4a 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "8d42525b90806b75030aef7dc7e16cc36ddb0df9",
+  "prompts": {},
+  "sessions": {
+    "s_abc6209f55ffeb": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "569611cd-d289-4ce3-8f41-a824c5565f9e",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  }
+}
