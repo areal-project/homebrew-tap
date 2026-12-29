@@ -1,6 +1,6 @@
 cask "areal-harness" do
-  version "0.1.41"
-  sha256 "503fd5cc6e2a7103748116303efea3fc391a153984c8707b08635c73692c8318"
+  version "0.1.42"
+  sha256 "0abc19402d46a8d130b33781fe26907242801dc2975bf03c33805d105828360a"
 
   url "https://github.com/areal-project/AReaL-Harness/releases/download/gui-v#{version}/AReaLHarness-#{version}-macos-arm64.dmg"
   name "AReaL Harness"
